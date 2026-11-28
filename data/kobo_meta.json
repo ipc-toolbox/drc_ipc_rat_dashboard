@@ -1,10 +1,10 @@
 {
-  "fetched_at": "2026-11-28T08:02:05+00:00",
+  "fetched_at": "2026-11-28T20:18:07+00:00",
   "partitions": {
     "national": {
       "status": "updated",
-      "records": 4653,
-      "size_kb": 1598.1
+      "records": 4666,
+      "size_kb": 1602.4
     },
     "ituri": {
       "status": "skipped-missing-secrets"
